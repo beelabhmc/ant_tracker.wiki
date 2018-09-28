@@ -2,4 +2,5 @@
 2. Make directories for `split`, `crop`, and `result` steps. Create constants.py with variable constants set equal to the names of the directories.
 3. Rename video files so they might be stored in the same directory. The script rename.py will use the following format: `C<exp_num><colony_name>-seg<seg_num>.mp4`
 4. Get a representative frame of each video using getFirstFrame.py.
-5. 
+5. Select ROI labels in each image using MATLAB commands `trainingImageLabeler` and `ROI_selector` in ROI_selector.m. Save the ROI labels in a txt file.
+6. Run antTracker.py to save resulting files in results dir and as tracking_results.csv.
