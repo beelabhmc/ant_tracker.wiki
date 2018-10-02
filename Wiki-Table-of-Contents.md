@@ -1,1 +1,0 @@
-[Protocol](https://github.com/beelabhmc/ant_tracker/wiki/Protocol)
