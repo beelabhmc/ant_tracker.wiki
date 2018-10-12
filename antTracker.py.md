@@ -6,3 +6,4 @@
 2. cropTimeAndSpace - 
     - first, videos are split via a [python wrapper around ffmpeg](https://github.com/c0decracker/video-splitter)
     - then, the coordinates of each box in `roi_labels.txt` is used to crop each of the split videos. again, ffmpeg is called from python to achieve this
+3. trackOneClip - uses [Matlab's motion based multiple object tracking](https://www.mathworks.com/help/vision/examples/motion-based-multiple-object-tracking.html) to generate a dataframe containing our results
