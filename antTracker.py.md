@@ -1,5 +1,5 @@
 # How to call it:
-`python antTracker.py --f out/roi/roi_labels.txt`
+`python antTracker.py --f roi/roi_labels.txt`
 
 # How does antTracker.py work?
 1. getBBox - read ROI label data into a dictionary keyed by a tuple containing the path to the frame (without its ext) and the ROI label name. The values of the dictionary are the coordinates of the ROI labels.
