@@ -1,3 +1,5 @@
+antTracker.py is no longer the preferred method of running this code. You should use the [snakemake](https://snakemake.readthedocs.io/en/stable/) pipeline instead. Instructions on how to do that can be found [here](https://github.com/beelabhmc/ant_tracker/wiki/Snakemake-Pipeline).
+
 # How to call it:
 `python antTracker.py --f roi/roi_labels.txt`
 
