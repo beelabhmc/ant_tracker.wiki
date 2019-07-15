@@ -15,6 +15,8 @@ To upload videos to purves, and to download the results from the pipeline, I rec
 
 If some error occurs in the execution of the pipeline, then you need to delete all of the files which it writes into the `intermediate` directory for the video (the files should be the `intermediate/split/<video-name>`, `intermediate/crop/<video-name>`, `intermediate/track/<video-name>`, and `intermediate/aggregate/<video-name>` directories, and the `intermediate/rois/<video-name>.txt` file.
 
+For downloading the videos onto purves, I recommend using the [gddown.py](https://github.com/JarredAllen/gddown.py) script which I wrote to easily specify mass downloads.
+
 ## Executing on Another Machine
 If you want to execute this code on another machine, then you'll need to clone this repository onto the computer you want to run it on. Once you've done that, install all the required dependencies (the check-dependencies.py script will be very helpful here), and then make a folder named `input/` in the root of this repository.
 
