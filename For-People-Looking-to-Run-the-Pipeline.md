@@ -1,3 +1,6 @@
+The most up-to-date version of the instructions to run the pipeline can be found here:
+https://docs.google.com/document/d/14aXoAgtajlZoEnAbhSp0OrTVR2zYARHKyJLFMPoevVw/edit?usp=sharing
+
 ## Executing on Purves
 Currently, the code is setup on purves, and people in the bee lab should be able to just execute the code directly on purves by logging in via ssh. In order to run the pipeline you need to be able to save and download packages larger then your home directory. Please install miniconda3 using [this guide](https://github.com/beelabhmc/ant_tracker/wiki/Conda-Manual-For-Mudd's-Computing-Environments-(purves-knuth-hopper)) written by Tom Fu. Then install the dependencies listed on the main README.
 
