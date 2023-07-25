@@ -1,4 +1,4 @@
-The most up-to-date version of the instructions to run the pipeline can be found here:
+The most up-to-date version of the instructions to run the pipeline for the first time can be found here:
 
 https://docs.google.com/document/d/14aXoAgtajlZoEnAbhSp0OrTVR2zYARHKyJLFMPoevVw/edit?usp=sharing
 
@@ -18,7 +18,7 @@ If some error occurs in the execution of the pipeline, then you need to delete a
 For downloading the videos onto purves, I recommend using the [gddown.py](https://github.com/JarredAllen/gddown.py) script which I wrote to easily specify mass downloads.
 
 ## Executing on Another Machine
-If you want to execute this code on another machine, then you'll need to clone this repository onto the computer you want to run it on. Once you've done that, install all the required dependencies (the check-dependencies.py script will be very helpful here), and then make a folder named `input/` in the root of this repository. Since the pipeline is not being run on purves, the virtual environment is not required to run the pipeline. 
+If you want to execute this code on another machine, then you'll need to clone this repository onto the computer you want to run it on. Once you've done that, install all the required dependencies (the check-dependencies.py script will be very helpful here), and then make a folder named `input/` in the root of this repository. Since the pipeline is not being run on purves, the virtual environment is not required to run the pipeline. If you are running on a Windows machine, it's recommended you also install WSL (Windows Subsystem for Linux) to resolve any potential pathing issues.
 
 After those two steps, you should be able to execute the pipeline using the same commands as you would on purves.
 
